@@ -16,6 +16,11 @@ Every future cut is judged against that finish, never a simplified toy version.
 
 </div>
 
+
+![Spy-noir poster frame](samples/spy-noir-poster-frame.webp)
+
+Sample frame made for this repo. Original silhouette, no copyrighted character.
+
 ---
 
 ## The bar
