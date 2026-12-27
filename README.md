@@ -11,46 +11,44 @@ Vermilion / ivory / gold. 2-frame hold. 132 BPM swing. Beat-synced hits, identit
 ![13 seconds](https://img.shields.io/badge/13.00s_·_1280×720-111111?style=for-the-badge)
 ![132 BPM](https://img.shields.io/badge/132_BPM-8B1E1E?style=for-the-badge)
 
-**The bar, in the builder's own verdict on the first approved cut: "I love this level. This is very good."**
-Every future cut is judged against that finish, never a simplified toy version.
 
 </div>
 
 
 ![Spy-noir poster frame](samples/spy-noir-poster-frame.webp)
 
-Sample frame made for this repo. Original silhouette, no copyrighted character.
+Sample frame. Original silhouette.
 
 ---
 
-## The bar
-First approved cut: 13.00s, 1280×720. Verdict: "I love this level. This is very good." Every future cut is judged against that finish, realistic, professional, very smooth, never a simplified toy version.
+## Reference cut
+13.00s, 1280x720. I set the timing, palette, and quality checks from that cut and use them for every new one.
 ## Features
 - Identity lock: character stays themselves, tone matches source (cute stays cute, fierce stays fierce; mascot teeth small, not fang-forward)
-- Locked timeline + audio cues + contact-sheet QC in `docs/master-prompt.md` (399-line reproducible prompt)
+- Locked timeline + audio cues + contact-sheet QC in `docs/design-notes.md` (399-line design spec)
 - Upload Figure 1 → Generate → finished cut in gallery (app in `src/`)
 - Beat strip / frame inspection UI
 ## How to use it
 1. Pick a clear Figure 1 (one character, readable silhouette).
-2. Run `docs/master-prompt.md` with your image/video model, swapping only the character description.
+2. Run `docs/design-notes.md` from the notes, swapping only the character description.
 3. QC: duration, beat hits, identity, tone, no near-black dips, contact sheet review.
 ## Rights note
-Copyrighted-character sample video/frames are excluded from this public package; placeholder media only. Use characters you own or have rights to.
+Use characters you own or have rights to.
 ## Repo layout
-`src/` app source · `docs/master-prompt.md` full master prompt · `samples/` notes
+`src/` app source · `docs/design-notes.md` full design notes · `samples/` notes
 ## Status
 Built Dec 2026. License: see `LICENSE-NOTE.md`.
 ## Privacy
-No credentials, emails, personal photos, account data, or databases are included. Sample media is AI-generated or placeholder. Verify rights before using third-party characters, brands, music, or photos.
+No credentials, emails, personal photos, account data, or databases are included. Verify rights before using third-party characters, brands, music, or photos.
 
 ## Code
-Full app source included: `src/client/src/` (App.tsx, main.tsx, api.ts), `src/server/src/` (actions.ts, schema.ts), `client/index.html`, `package.json`, tsconfig. Master prompt in `docs/master-prompt.md` works standalone with an image/video model.
+Full app source included: `src/client/src/` (App.tsx, main.tsx, api.ts), `src/server/src/` (actions.ts, schema.ts), `client/index.html`, `package.json`, tsconfig. Design notes in `docs/design-notes.md` stands on its own as a build spec.
 
 ## What each file is
 
 | Path | What it is |
 |---|---|
-| `docs/master-prompt.md` | The full reproducible prompt: locked 13s timeline, beat cues, QC. Works standalone with an image/video model. |
+| `docs/design-notes.md` | The full design spec: locked 13s timeline, beat cues, QC. Stands on its own as a build spec. |
 | `src/client/src/App.tsx` | Main app UI: upload, generate, gallery, beat-strip inspection. Code provided. |
 | `src/client/src/api.ts` / `main.tsx` / `theme.css` | API client, app entry, styling. |
 | `src/server/src/actions.ts` / `schema.ts` | Server actions and database schema. |
@@ -60,4 +58,4 @@ Full app source included: `src/client/src/` (App.tsx, main.tsx, api.ts), `src/se
 | `samples/` | Sample notes/media. Copyrighted-character cut excluded. |
 | `LICENSE-NOTE.md` / `.gitignore` | License note; keeps env/db/build files out of git. |
 
-Code status: full source provided as reference. The prompt path is runnable today with an image/video model; the app source needs its original runtime/deps to run end to end.
+Code status: full source provided as reference. The design notes are usable today; the app source needs its original runtime/deps to run end to end.
